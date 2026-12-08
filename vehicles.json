@@ -1,0 +1,110 @@
+[
+  {
+    "id": "range-rover-evoque",
+    "name": "Range Rover Evoque",
+    "category": "SUV",
+    "description": "La ville à votre rythme.",
+    "transmission": "Automatique",
+    "fuel": "Hybride",
+    "seats": 5,
+    "rentalPrice": 85000,
+    "salePrice": 32500000,
+    "modes": [
+      "location",
+      "achat"
+    ],
+    "image": "./images/evoque.jpg",
+    "imagePosition": "center",
+    "badge": "Coup de cœur"
+  },
+  {
+    "id": "mercedes-classe-c",
+    "name": "Mercedes-Benz Classe C",
+    "category": "Berline",
+    "description": "Le confort, partout avec vous.",
+    "transmission": "Automatique",
+    "fuel": "Essence",
+    "seats": 5,
+    "rentalPrice": 75000,
+    "salePrice": 28500000,
+    "modes": [
+      "location",
+      "achat"
+    ],
+    "image": "./images/mercedes.jpg",
+    "imagePosition": "center",
+    "badge": "Populaire"
+  },
+  {
+    "id": "porsche-911",
+    "name": "Porsche 911 Carrera",
+    "category": "Sportive",
+    "description": "Pour les routes qui se savourent.",
+    "transmission": "Automatique",
+    "fuel": "Essence",
+    "seats": 4,
+    "rentalPrice": 250000,
+    "salePrice": 98000000,
+    "modes": [
+      "location",
+      "achat"
+    ],
+    "image": "./images/porsche.jpg",
+    "imagePosition": "center",
+    "badge": "Exception"
+  },
+  {
+    "id": "bmw-x5",
+    "name": "BMW X5",
+    "category": "SUV",
+    "description": "De l’espace pour aller plus loin.",
+    "transmission": "Automatique",
+    "fuel": "Diesel",
+    "seats": 5,
+    "rentalPrice": 110000,
+    "salePrice": 42000000,
+    "modes": [
+      "location",
+      "achat"
+    ],
+    "image": "./images/bmw.jpg",
+    "imagePosition": "center",
+    "badge": "Tout confort"
+  },
+  {
+    "id": "audi-a5",
+    "name": "Audi A5 Sportback",
+    "category": "Berline",
+    "description": "Une allure qui ne passe pas inaperçue.",
+    "transmission": "Automatique",
+    "fuel": "Essence",
+    "seats": 5,
+    "rentalPrice": 95000,
+    "salePrice": 36000000,
+    "modes": [
+      "location",
+      "achat"
+    ],
+    "image": "./images/audi.jpg",
+    "imagePosition": "center",
+    "badge": "Élégance"
+  },
+  {
+    "id": "mercedes-g",
+    "name": "Mercedes-Benz Classe G",
+    "category": "SUV",
+    "description": "Une présence incomparable.",
+    "transmission": "Automatique",
+    "fuel": "Essence",
+    "seats": 5,
+    "rentalPrice": 280000,
+    "salePrice": 125000000,
+    "modes": [
+      "location",
+      "achat"
+    ],
+    "image": "./images/gclass.jpg",
+    "imagePosition": "center",
+    "badge": "Exception"
+  }
+]

@@ -1,0 +1,127 @@
+/* Navigation and direct contact, shared across the showroom. */
+.site-header { position:relative; z-index:10; }
+.brand-logo { width:68px; height:68px; flex:none; border-radius:50%; object-fit:contain; }
+.brand-wordmark { font-family:'Manrope',sans-serif; font-size:19px; font-weight:700; letter-spacing:.12em; }
+.brand-wordmark small { font-size:8px; letter-spacing:.14em; }
+.footer-brand .brand-logo { width:78px; height:78px; }
+.experience-photo { position:relative; margin:0; width:100%; overflow:hidden; border:1px solid #bda47755; background:#171715; }
+.experience-photo img { width:100%; height:430px; display:block; object-fit:cover; }
+.experience-photo figcaption { position:absolute; right:0; bottom:0; padding:12px 18px; color:#e8d8b8; background:#151513de; font-size:11px; letter-spacing:.04em; }
+.desktop-nav a[aria-current="page"] { color:#d5bc89; }
+.mobile-menu { display:none; }
+.whatsapp-float { position:fixed; right:24px; bottom:24px; z-index:20; display:flex; align-items:center; gap:9px; min-height:52px; padding:0 17px; border:1px solid #eadab8; border-radius:30px; background:#d5bc89; color:#191714; box-shadow:0 8px 30px #0003; font-size:12px; font-weight:700; }
+.whatsapp-float:hover { background:#ead7ad; }
+.whatsapp-float svg { width:21px; height:21px; flex:none; }
+.success-state .whatsapp-retry { margin:18px auto 5px; justify-content:center; }
+.done-button { background:transparent; color:#332d24; border:1px solid #c7bba6; margin-left:8px; }
+
+/* The gallery follows the large image / small preview pattern in the brief. */
+.interior-page { background:#fff; }
+.gallery-page { background:#11110f; color:#fff; }
+.gallery-intro { padding-top:90px; padding-bottom:46px; }
+.interior-heading { display:flex; justify-content:space-between; align-items:flex-end; gap:30px; }
+.interior-heading h1,.about-hero h1,.contact-copy h1 { margin:0; font:400 clamp(52px,6vw,82px)/1.06 'Playfair Display',Georgia,serif; letter-spacing:-.045em; }
+.interior-heading h1 em,.about-hero h1 em,.contact-copy h1 em { color:#cbb589; font-weight:400; }
+.interior-heading p,.about-hero-content > p:not(.section-kicker) { color:#c6c0b6; line-height:1.8; font-size:14px; margin:20px 0 0; }
+.interior-side-note { color:#bdb4a3; font-size:11px; line-height:1.8; text-align:right; }
+.gallery-wrap { padding-bottom:120px; }
+.gallery-stage { position:relative; height:min(610px,52vw); min-height:400px; background:#292824; overflow:hidden; }
+.gallery-stage > img { width:100%; height:100%; object-fit:cover; object-position:center; }
+.gallery-overlay { position:absolute; inset:0; background:linear-gradient(0deg,#090908df,transparent 55%); pointer-events:none; }
+.gallery-caption { position:absolute; left:40px; bottom:38px; right:150px; }
+.gallery-caption > span { color:#d5bc89; font-size:11px; letter-spacing:.12em; }
+.gallery-caption h2 { font:400 clamp(28px,3vw,43px)/1.1 'Playfair Display',Georgia,serif; margin:10px 0; }
+.gallery-caption p { margin:0; color:#e2dbcf; font-size:13px; }
+.gallery-count { position:absolute; right:40px; top:30px; font-size:12px; letter-spacing:.12em; color:#fff; }
+.gallery-arrows { display:flex; gap:8px; position:absolute; right:40px; top:68px; }
+.gallery-arrows button { width:46px; height:46px; border:1px solid #ffffff85; background:#16161499; color:#fff; font-size:19px; }
+.gallery-arrows button:hover { background:#d5bc89; color:#151513; border-color:#d5bc89; }
+.gallery-controls { display:flex; justify-content:space-between; align-items:center; gap:20px; margin-top:40px; }
+.gallery-controls .section-kicker { margin:0 0 9px; }
+.gallery-help { margin:0; font-size:12px; color:#bcb4a8; }
+.gallery-play { background:none; border:1px solid #77684f; padding:10px 15px; color:#eee7db; font-size:11px; white-space:nowrap; }
+.gallery-play:hover { border-color:#d5bc89; }
+.gallery-thumbnails { display:flex; gap:14px; overflow-x:auto; padding:22px 1px 15px; scrollbar-color:#a28756 #24221e; }
+.gallery-thumb { min-width:185px; width:185px; padding:0 0 12px; background:#1c1c19; border:1px solid transparent; text-align:left; color:#e9e3d9; opacity:.65; }
+.gallery-thumb img { display:block; width:100%; height:110px; object-fit:cover; filter:blur(1.2px); transition:filter .3s; }
+.gallery-thumb span { display:block; padding:12px 10px 0; font-size:11px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.gallery-thumb:hover,.gallery-thumb.selected { opacity:1; }
+.gallery-thumb:hover img,.gallery-thumb.selected img { filter:none; }
+.gallery-thumb.selected { border-color:#c7a66a; }
+.gallery-disclaimer { margin-top:20px; font-size:11px; color:#b1aa9e; }
+.gallery-footer-link { margin-top:35px; }
+.interior-footer { padding-top:80px; }
+
+/* About and contact have their own layouts while sharing the same identity. */
+.about-hero { min-height:580px; display:flex; align-items:center; color:#fff; background:linear-gradient(90deg,#0c0c0cf2 0%,#0c0c0cd0 35%,#0c0c0c35 100%),url('./images/hero-luxury.png') center/cover; }
+.about-hero-content { padding-top:80px; padding-bottom:80px; }
+.about-hero-content > p:not(.section-kicker) { max-width:420px; }
+.about-hero .button { margin-top:32px; }
+.about-story { display:grid; grid-template-columns:1fr 1fr; gap:80px; padding-top:120px; padding-bottom:70px; }
+.about-story h2,.interior-cta h2 { font:400 clamp(38px,4vw,55px)/1.12 'Playfair Display',Georgia,serif; letter-spacing:-.04em; margin:0; }
+.about-story > div:last-child p { max-width:480px; color:#6f6a63; font-size:14px; line-height:1.95; margin:0 0 20px; }
+.about-values { display:grid; grid-template-columns:repeat(3,1fr); padding-bottom:110px; }
+.about-values article { border-top:1px solid #ddd6c9; padding:28px 25px 0 0; }
+.about-values article + article { padding-left:25px; }
+.about-values span { color:#9b7d49; font-size:11px; }
+.about-values h3 { font:400 26px 'Playfair Display',Georgia,serif; margin:16px 0 10px; }
+.about-values p { color:#6f6a63; font-size:13px; line-height:1.8; max-width:300px; }
+.interior-cta { background:#1a1917; color:#fff; padding:55px 65px; display:flex; justify-content:space-between; align-items:center; gap:25px; margin-bottom:90px; }
+.interior-cta .button-white { background:transparent; border:1px solid #9b865f; color:#ead9b8; }
+.interior-cta .button-white:hover { background:#d5bc89; color:#181714; }
+.contact-section { display:grid; grid-template-columns:1fr .9fr; gap:90px; padding-top:110px; padding-bottom:120px; align-items:start; }
+.contact-copy { padding-top:30px; }
+.contact-copy h1 { font-size:clamp(48px,5vw,68px); }
+.contact-copy h1 em { color:#9b8051; }
+.contact-copy > p:not(.section-kicker) { color:#6f6a63; line-height:1.9; font-size:14px; max-width:420px; margin:25px 0 0; }
+.contact-note { border-left:2px solid #c4aa77; padding-left:18px; margin:45px 0 28px; }
+.contact-note span { font:400 20px 'Playfair Display',Georgia,serif; }
+.contact-note p { color:#6f6a63; font-size:12px; line-height:1.8; }
+.contact-card { background:#f7f6f3; border:1px solid #ece8e0; padding:42px; }
+.contact-card h2 { font:400 29px 'Playfair Display',Georgia,serif; letter-spacing:-.025em; margin:0; }
+.contact-card > p:not(.section-kicker) { color:#706b63; font-size:13px; margin:10px 0 26px; }
+.contact-card select { width:100%; border:1px solid #dcd7cc; padding:12px; background:#fff; color:var(--ink); font-size:13px; }
+.contact-retry { display:inline-block; color:#735724; margin-top:15px; text-decoration:underline; font-size:13px; }
+
+@media(max-width:1000px) { .desktop-nav { gap:18px; } .contact-section { gap:45px; } }
+@media(max-width:680px) {
+  .site-header .brand-logo { width:54px; height:54px; }
+  .brand-wordmark { font-size:16px; }
+  .brand-wordmark small { font-size:7px; }
+  .experience-photo { margin-bottom:45px; }
+  .experience-photo img { height:auto; aspect-ratio:1.5; }
+  .site-header .header-contact { display:none; }
+  .mobile-menu { display:block; position:relative; }
+  .mobile-menu summary { color:#f4eee2; list-style:none; cursor:pointer; font-size:12px; padding:12px 0 12px 12px; }
+  .mobile-menu summary::-webkit-details-marker { display:none; }
+  .mobile-menu summary span { color:#d5bc89; margin-left:8px; font-size:17px; }
+  .mobile-menu nav { position:absolute; top:100%; right:0; width:210px; background:#171715; padding:12px 20px; border:1px solid #695c45; box-shadow:0 14px 30px #0005; }
+  .mobile-menu nav a { display:block; padding:13px 0; color:#f6f1e8; font-size:13px; border-bottom:1px solid #ffffff18; }
+  .mobile-menu nav a:last-child { border-bottom:0; }
+  .whatsapp-float { right:16px; bottom:16px; padding:0; width:52px; height:52px; justify-content:center; }
+  .whatsapp-float span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .gallery-intro { padding-top:60px; padding-bottom:32px; }
+  .interior-heading h1,.about-hero h1 { font-size:48px; }
+  .interior-side-note { display:none; }
+  .gallery-stage { height:430px; min-height:0; }
+  .gallery-caption { left:22px; bottom:26px; right:22px; }
+  .gallery-count { top:20px; right:20px; }
+  .gallery-arrows { right:20px; top:55px; }
+  .gallery-arrows button { width:40px; height:40px; }
+  .gallery-controls { align-items:flex-start; }
+  .gallery-thumb { min-width:150px; width:150px; }
+  .gallery-thumb img { height:90px; }
+  .gallery-wrap { padding-bottom:75px; }
+  .about-hero { min-height:540px; background-position:62% center; }
+  .about-story,.contact-section { grid-template-columns:1fr; gap:35px; padding-top:75px; padding-bottom:65px; }
+  .about-story h2,.interior-cta h2 { font-size:38px; }
+  .about-values { grid-template-columns:1fr; gap:24px; padding-bottom:75px; }
+  .about-values article + article { padding-left:0; }
+  .interior-cta { display:block; padding:35px 25px; margin-bottom:65px; }
+  .interior-cta .button { margin-top:25px; }
+  .contact-copy { padding-top:0; }
+  .contact-copy h1 { font-size:45px; }
+  .contact-note { margin-top:30px; }
+  .contact-card { padding:28px 22px; }
+}
+@media(prefers-reduced-motion:reduce) { .gallery-thumb img { transition:none; } }

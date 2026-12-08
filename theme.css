@@ -1,0 +1,128 @@
+/* Prado : noir profond, blanc et champagne brossé. */
+:root { --ink:#181714; --blue:#8a6c37; --dark:#10100f; --muted:#716c63; --line:#e8e5df; --pale:#f7f6f3; --gold-light:#d5ba80; }
+body { background:#fff; }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.viewer:focus-visible { outline-color:#b89a60; }
+.demo-banner { background:#1a1917; color:#d1c8b8; padding:7px 15px; font-size:11px; }
+.site-header { height:88px; background:#10100f; color:#f5f2ec; border-bottom:1px solid #ffffff18; }
+.brand { color:#fff; font-family:Manrope,sans-serif; font-size:17px; letter-spacing:.08em; }
+.brand-light { font-weight:400; }
+.brand small { color:#c3aa79; font-size:7px; letter-spacing:.22em; }
+.brand-mark { gap:2px; }
+.brand-mark i { width:3px; height:27px; background:#cbb281; }
+.desktop-nav { color:#d6d1c8; font-size:12px; gap:39px; font-weight:500; }
+.desktop-nav a:hover,.text-link:hover { color:#b99b61; }
+.header-contact { border-color:#8d7c5c; color:#f0e9dc; font-size:11px; font-weight:500; padding:15px 17px; }
+.header-contact:hover { background:#c1a673; border-color:#c1a673; color:#181714; }
+
+/* Le premier écran donne toute sa place à la voiture et au message. */
+.hero { height:min(735px,calc(100vh - 110px)); min-height:590px; background:#0b0b0a; }
+.hero-image { background:#10100f url('./images/hero-luxury.png') center center / cover no-repeat; }
+.hero-shade { background:linear-gradient(90deg,#0b0b0bf2 0%,#0b0b0bd1 28%,#0b0b0b42 59%,#0b0b0b0d 100%),linear-gradient(0deg,#0b0b0bbd,transparent 30%); }
+.hero-copy { padding-bottom:18px; }
+.hero-kicker { color:#dbc397; font-size:11px; font-weight:500; letter-spacing:.13em; }
+.hero-kicker span,.section-kicker span { width:32px; height:1px; background:#c7a66a; }
+.hero h1,.section-heading h2,.experience h2,.closing h2,.dialog-inner h2 { font-family:'Playfair Display',Georgia,serif; font-weight:400; letter-spacing:-.045em; }
+.hero h1 { font-size:clamp(62px,7.1vw,104px); line-height:1.06; margin:26px 0; }
+.hero-copy > p { color:#ded8cd; font-size:15px; line-height:1.85; margin-bottom:34px; }
+.hero-actions { gap:32px; }
+.button { min-height:56px; font-size:12px; font-weight:600; }
+.button-white { background:#d5bc89; color:#191814; }
+.button-white:hover { background:#ead7ad; color:#191814; }
+.hero-link { border-bottom:1px solid #b29a71; padding:12px 0; font-size:12px; font-weight:500; color:#eee9e0; }
+.hero-link span { color:#d5bc89; margin-left:12px; }
+.hero-bottom { bottom:33px; align-items:center; }
+.hero-bottom strong { color:#d1bc96; font-size:10px; letter-spacing:.18em; }
+.hero-bottom div:first-child > span { color:#c1b8a9; font-size:11px; }
+.hero-scroll { display:flex!important; align-items:center; gap:12px; color:#c9c0b2; font-size:10px!important; letter-spacing:.08em!important; }
+.hero-scroll span { font-size:18px; color:#d1bc96; }
+
+/* Recherche et collection évoquent un catalogue, sans gêner les filtres. */
+.search-section { margin-top:-1px; }
+.search-box { grid-template-columns:1.3fr 1fr 1fr auto; min-height:122px; padding:26px 32px; gap:25px; background:#fff; border-bottom:1px solid #e9e4d9; box-shadow:0 20px 55px #211b100e; }
+.search-intro strong { font:400 22px/1.2 'Playfair Display',Georgia,serif; letter-spacing:-.02em; }
+.search-intro small { color:#77726b; font-size:11px; margin-top:7px; }
+.search-control { border-left-color:#e9e4d9; }
+.search-control label { color:#77726b; font-size:11px; margin-bottom:9px; }
+.search-control select,.filter-row select { font-size:12px; font-weight:600; color:#27241f; }
+.button-blue { background:#181714; color:#fff; padding:0 22px; }
+.button-blue:hover { background:#a98a51; color:#fff; }
+.section-space { padding-top:130px; padding-bottom:130px; }
+.section-heading { margin-bottom:55px; }
+.section-kicker { color:#8c713f; text-transform:none; font-size:11px; letter-spacing:.12em; font-weight:600; }
+.section-heading h2,.experience h2 { font-size:clamp(43px,4.4vw,63px); line-height:1.1; }
+.section-heading h2 em,.experience h2 em { font-family:inherit; font-style:italic; color:inherit; }
+.heading-aside p,.how-intro { color:#6f6a63; font-size:13px; line-height:1.9; }
+.text-link { color:#2b2823; font-size:11px; border-bottom:1px solid #c2ae8b; padding-bottom:9px; }
+.text-link span { color:#977840; }
+.catalog-toolbar { margin-bottom:30px; border-color:#e4e0d8; }
+.mode-tabs { gap:36px; }
+.mode-tabs button { color:#77716a; font-weight:500; }
+.mode-tabs button.active { color:#1d1c19; }
+.mode-tabs button.active:after { background:#a48349; height:2px; }
+.filter-row label,.result-count { color:#746f67; }
+.vehicle-grid { gap:44px 26px; }
+.vehicle-image { height:245px; background:#eeeae3; }
+.vehicle-image img { filter:saturate(.72); }
+.vehicle-badge { background:#fff; color:#554a37; padding:8px 11px; font-size:10px; font-weight:500; }
+.vehicle-content { padding-top:20px; }
+.vehicle-type { color:#8a7248; font-size:11px; }
+.vehicle-title-row h3 { font:400 23px/1.2 'Playfair Display',Georgia,serif; letter-spacing:-.02em; margin:8px 0; }
+.vehicle-description,.vehicle-specs { color:#716c63; }
+.vehicle-specs { border-color:#e9e5de; }
+.vehicle-price small,.vehicle-price span,.demo-note { color:#77716a; }
+.vehicle-price strong { font-size:15px; }
+.card-button { color:#24211b; background:#f1eee8; font-weight:600; }
+.card-button:hover { background:#d5bc89; color:#191714; }
+
+.experience { background:#151513; color:#fff; }
+.experience-inner { min-height:570px; }
+.section-kicker.light { color:#cab38b; }
+.experience h2 em { color:#c4b9a6; }
+.experience-copy > p:not(.section-kicker) { color:#c6c0b6; font-size:14px; }
+.experience .button-white,.closing .button-white { background:transparent; color:#e3d2b3; border:1px solid #9b865f; }
+.experience .button-white:hover,.closing .button-white:hover { background:#d5bc89; color:#171714; }
+.viewer-wrap { background:radial-gradient(ellipse,#51483a 0%,#282621 42%,transparent 72%); }
+.viewer-hint,.viewer-tag span { color:#c3b7a3; }
+.viewer-hint span { border-color:#78694f; }
+.viewer-fallback { color:#e6e0d5; }
+.steps article { border-color:#e5e0d8; }
+.steps h3 { font:400 23px/1.2 'Playfair Display',Georgia,serif; }
+.steps p { color:#6f6a63; font-size:13px; }
+.step-num { color:#9c8b6f; }
+.closing { background:#1d1c19; border:1px solid #8d7a57; color:#fff; }
+.closing p { color:#cdb68c; }
+.closing h2 { font-size:42px; }
+.footer { background:#10100f; }
+.footer-main p,.footer-main a:not(.brand),.footer-main div > span { color:#bdb8ae; }
+.footer-signature { font:400 34px/1.1 'Playfair Display',Georgia,serif; color:#eee8dc; }
+.footer-signature span { color:#c3a76f!important; }
+.footer-bottom { color:#b0aa9f; }
+.footer-bottom a { color:#ddd1bb; }
+dialog::backdrop { background:#0a0a09c7; }
+.close-dialog,.dialog-subtitle,.form-disclaimer,.success-state p,.loading,.empty { color:#6f6a63; }
+.form-grid input,.form-grid textarea { border-color:#dcd7cc; }
+
+@media(max-width:1000px) { .search-box { grid-template-columns:1fr 1fr; } }
+@media(max-width:680px) {
+  .site-header { height:70px; }
+  .brand { font-size:14px; }
+  .header-contact { font-size:10px; padding:12px 10px; }
+  .hero { height:670px; min-height:0; }
+  .hero-image { background-position:62% center; }
+  .hero-shade { background:linear-gradient(90deg,#0b0b0bee,#0b0b0b80 75%),linear-gradient(0deg,#0b0b0bc7,transparent 45%); }
+  .hero h1 { font-size:clamp(49px,13vw,68px); letter-spacing:-.045em; }
+  .hero-copy > p { font-size:13px; }
+  .hero-actions { gap:9px; }
+  .hero-bottom { bottom:22px; }
+  .search-box { grid-template-columns:minmax(0,1fr) minmax(0,1fr); padding:27px 20px; gap:22px 15px; }
+  .search-intro strong { font-size:21px; }
+  .search-control { min-width:0; }
+  .search-control select { font-size:11px; }
+  .search-box .button { width:100%; }
+  .section-space { padding-top:78px; padding-bottom:78px; }
+  .section-heading h2,.experience h2 { font-size:41px; }
+  .vehicle-image { height:250px; }
+  .vehicle-grid { gap:37px; }
+  .experience-inner { min-height:0; }
+  .closing h2 { font-size:33px; }
+}
